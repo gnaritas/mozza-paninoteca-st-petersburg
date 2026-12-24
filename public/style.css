@@ -183,12 +183,12 @@ blockquote cite { display: block; margin-top: 6px; font-style: normal; font-size
 .faq details p { margin: 8px 0 0; }
 
 /* breadcrumbs */
-.crumbs { font-size: 0.82rem; color: var(--mute); padding: 16px 0 0; }
+.crumbs { font-size: 0.82rem; color: var(--mute); padding: 16px 20px 0; }
 .crumbs a { color: var(--mute); }
 .crumbs a:hover { color: var(--tomato); }
 
 /* page head (interior pages) */
-.pagehead { padding: 8px 0 6px; }
+.pagehead { padding: 8px 20px 6px; }
 .pagehead h1 { font-size: clamp(1.9rem, 5vw, 2.8rem); color: var(--green); margin: 8px 0 12px; }
 .pagehead h1 .dot { color: var(--tomato); }
 
