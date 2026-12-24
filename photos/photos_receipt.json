@@ -1,0 +1,48 @@
+{
+  "slug": "mozza-paninoteca-st-petersburg",
+  "biz": "Mozza Paninoteca",
+  "matched_name": "Mozza Paninoteca",
+  "city": "St. Petersburg",
+  "state": "FL",
+  "count": 4,
+  "source": "hand-written \u2014 GBP listing exists (fid 0x88c2e108d475bcad:0x855cd7aaf011ed6d, name+address exact match) but carries 0 photos; sourced from the shop's own Instagram (instagram.com/mozzastpete) + press coverage, each vision-audited for business match per photos-first ruling 2026-12-03",
+  "photos": [
+    {
+      "file": "mozza-1-sandwich.jpg",
+      "bytes": 142288,
+      "w": 1080,
+      "h": 790,
+      "sha256": "737896dda919dc11c835453b100465488dfadfcd7efec3091e82946fb48fb24b",
+      "alt": "Stacked Italian sandwich with mortadella, fresh mozzarella and pistachio pesto \u2014 Mozza's buildout post (photo by Madison Rae Photography)",
+      "source": "instagram.com/mozzastpete (shop's own account, December 2026 buildout post; photo credit @madisonrae.photo in the post)"
+    },
+    {
+      "file": "mozza-2-caprese.jpg",
+      "bytes": 134288,
+      "w": 870,
+      "h": 675,
+      "sha256": "42b2caccf91416927e31060ae5030cb4624fe84f5740fcd391560a3760920d88",
+      "alt": "Mozzarella pulled fresh daily with tomato, basil, olive oil and salt \u2014 the shop's mozzarella plate",
+      "source": "tampalatest.com og:image from 'This St. Pete shop makes mozzarella from scratch' (December 2026 press coverage of the shop)"
+    },
+    {
+      "file": "mozza-3-tee.jpg",
+      "bytes": 106097,
+      "w": 1080,
+      "h": 1080,
+      "sha256": "b99144043d6a79c973cad4a11c69637e66c61a3cd34c0133d27dacf92738ba68",
+      "alt": "Mozzarella Mike tee \u2014 artwork by St. Pete artist Joe Frontel, printed by Sick Dope Fresh",
+      "source": "instagram.com/mozzastpete (shop's own tee-drop post, December 2026)"
+    },
+    {
+      "file": "mozza-4-flyer.jpg",
+      "bytes": 137173,
+      "w": 900,
+      "h": 900,
+      "sha256": "4262c686ca28c23b8c58da57f1b0d126f9b8907ebd5d452924cfdbc0447892bf",
+      "alt": "Mozza soft-opening announcement \u2014 Saturday and Sunday, December 26 and 27, 12 to 5, at 2319 Dr M.L.K. Jr St N",
+      "source": "instagram.com/mozzastpete (shop's own soft-open announcement graphic)"
+    }
+  ],
+  "harvested_at": "2026-12-24"
+}

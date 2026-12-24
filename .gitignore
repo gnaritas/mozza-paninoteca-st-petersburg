@@ -1,0 +1,8 @@
+node_modules/
+send-envelope.json
+__pycache__/
+*.bak
+sweep_*/
+photos_raw/
+shots/
+contact_sheet/
