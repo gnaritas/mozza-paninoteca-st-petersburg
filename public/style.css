@@ -193,8 +193,7 @@ blockquote cite { display: block; margin-top: 6px; font-style: normal; font-size
 .pagehead h1 .dot { color: var(--tomato); }
 
 /* about page */
-.aboutcols { max-width: 720px; }
-.aboutcols p { margin: 0 0 16px; }
+.aboutcols p { margin: 0 0 16px; max-width: 720px; }
 .credits {
   max-width: 720px; background: var(--paper-2); border-radius: 12px; padding: 16px 18px;
   margin: 8px 0 26px; font-size: 0.92rem; color: var(--ink);
